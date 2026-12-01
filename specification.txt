@@ -1,0 +1,25 @@
+tags uesd:
+html
+head
+title
+body
+footer
+div
+decation
+nav
+header
+button
+p
+ol
+ul
+li
+a
+
+JS implimenation:
+for dark mood
+
+Bootstrap implementation:
+hero and feartures
+
+css:
+color and background-color
