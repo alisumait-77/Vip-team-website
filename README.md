@@ -1,2 +1,2 @@
 # Vip-team-website
-Official website for IB Teams, showcasing the team's identity, activities, and initiatives.
+Official website for VIP Teams, showcasing the team's identity, activities, and initiatives.
